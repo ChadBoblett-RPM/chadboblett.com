@@ -281,3 +281,25 @@ body.media-kit .cta-row .btn{font-size:1.125rem}
  .media-items h4 a{display:block;padding:12px 0}
  .history-link{display:inline-block;min-height:44px;padding:12px 0}
 }
+.brand-banner,.partner-art,.cpm-preview,.article-brand{
+ display:block;width:100%;height:auto;max-width:100%;object-fit:contain;object-position:center;
+ background:#07152a
+}
+.brand-banner{border-radius:16px;box-shadow:0 16px 40px rgba(0,0,0,.28)}
+.hero .brand-banner{margin:0 0 28px}
+.brand-banner-wrap{margin:0 0 8px}
+.partner-art{border-radius:10px;margin:0 0 16px}
+.article-brand{border-radius:14px;margin:0 0 24px}
+.section-brand{margin:0 0 28px}
+.cpm-preview{width:min(100%,420px);margin:0 auto;border-radius:18px;box-shadow:0 16px 40px rgba(11,31,58,.18)}
+.cpm-panel{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:36px;align-items:center}
+.archive-hub-links{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.archive-hub-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
+@media (max-width:860px){
+ .hero .brand-banner{margin:0 0 18px;border-radius:12px}
+ .cpm-panel{grid-template-columns:1fr;gap:22px}
+ .cpm-preview{width:min(100%,340px)}
+}
+@media print{
+ body.media-kit .brand-banner{box-shadow:none;border-radius:8px;margin:0 0 10px}
+}
