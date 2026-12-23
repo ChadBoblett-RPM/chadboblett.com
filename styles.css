@@ -17,9 +17,9 @@ a{color:#0a4fb3}
 .site-header{background:var(--navy);position:sticky;top:0;z-index:5;box-shadow:0 2px 12px rgba(0,0,0,.25)}
 .nav{display:flex;align-items:center;justify-content:space-between;min-height:72px}
 .brand{color:#fff;font-weight:850;font-size:1.35rem;text-decoration:none;letter-spacing:.01em;display:inline-flex;align-items:center;min-height:44px}
-nav ul{list-style:none;display:flex;align-items:center;gap:18px;margin:0;padding:0}
+nav ul{list-style:none;display:flex;align-items:center;gap:14px;margin:0;padding:0}
 nav a[aria-current="page"]{color:var(--gold)}
-nav a{color:#fff;font-weight:700;text-decoration:none;padding:8px 0;font-size:1.05rem}
+nav a{color:#fff;font-weight:700;text-decoration:none;padding:8px 0;font-size:1rem}
 nav a:hover{color:var(--gold)}
 nav a.nav-cta{background:var(--red);padding:10px 18px;border-radius:8px}
 nav a.nav-cta:hover{background:var(--red-d);color:#fff}
@@ -89,6 +89,8 @@ input:focus{border-color:var(--navy)}
 .cta-band{background:var(--navy);color:#fff}.cta-band h2{color:#fff}.cta-band .lead{color:#dfe6f0;margin:0 auto 8px}
 .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 4px;font-weight:800;text-underline-offset:.18em}
 .hero .text-link,.cta-band .text-link{color:#fff}
+.hero .btn-secondary,.cta-band .btn-secondary{background:#fff;color:var(--navy);border-color:#fff}
+.cta-band .btn-outline{background:transparent;color:#fff;border-color:#fff}
 .hero-actions{align-items:center}
 .center{text-align:center;justify-content:center}
 .site-footer{background:#07152a;color:#dfe6f0;padding:44px 0;font-size:1rem}
@@ -135,7 +137,11 @@ input:focus{outline:4px solid var(--gold);outline-offset:2px}
 nav a{display:inline-block;min-height:44px}
 .chips li,.facts li{line-height:1.4}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover{transform:none}}
-@media (max-width:860px){nav a{font-size:1.15rem;padding:12px 0}}
+@media (max-width:860px){nav a{font-size:1.1rem;padding:12px 0}}
+@media (min-width:861px) and (max-width:1100px){
+ nav ul{gap:10px}
+ nav a{font-size:.92rem}
+}
 @media (max-width:420px){body{font-size:18px}.wrap{padding:0 16px}.stats strong{font-size:1.6rem}.cta-row .btn{font-size:1.05rem;padding:12px 16px}.card{padding:20px}}
 @media (forced-colors:active){.btn,.filter{border:2px solid ButtonText}}
 
