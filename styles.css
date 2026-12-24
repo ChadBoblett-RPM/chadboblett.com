@@ -318,16 +318,24 @@ body.media-kit .cta-row .btn{font-size:1.125rem}
 .logo-frame-triumph img{width:min(100%,220px)}
 .logo-frame-loadpay{background:#FFFFFF;border:2px solid #141414}
 .logo-frame-loadpay img{width:min(100%,260px)}
+.logo-frame-tcs{background:#111317}
+.logo-frame-tcs img{width:min(100%,155px)}
 .partner-logos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 16px}
+.partner-logos-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .partner-logos .logo-frame{margin:0;min-height:96px;padding:22px 18px}
+.partner-logos-3 .logo-frame{min-height:104px;padding:18px 12px}
 .sponsor-logo-row{display:grid;grid-template-columns:minmax(0,280px) minmax(0,320px);gap:16px;margin:0 0 28px;align-items:stretch}
+.sponsor-logo-row-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .sponsor-logo-row .logo-frame{margin:0;min-height:120px}
+.highway-logos{display:grid;gap:12px;margin:0 0 16px}
+.highway-logos .logo-frame{margin:0}
+.tfx-graphic{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;object-position:center;background:#0b1220}
 
 @media (max-width:860px){
  .hero .brand-banner{margin:0 0 18px}
  .cpm-panel{grid-template-columns:1fr;gap:22px}
  .cpm-preview{width:min(100%,340px)}
- .partner-logos,.sponsor-logo-row{grid-template-columns:1fr}
+ .partner-logos,.partner-logos-3,.sponsor-logo-row,.sponsor-logo-row-3{grid-template-columns:1fr}
  .rpm-logo,.rpm-page-logo{width:min(100%,420px)}
 }
 @media print{

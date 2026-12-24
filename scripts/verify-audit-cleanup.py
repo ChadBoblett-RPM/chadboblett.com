@@ -65,7 +65,7 @@ def main() -> int:
     allowed_fuel = re.compile(r"fuel card", re.I)
     for rel in ("rpm-masters/index.html", "sponsors/index.html", "media-kit/index.html"):
         text = (ROOT / rel).read_text(encoding="utf-8")
-        stripped = allowed_fuel.sub("", text)
+        stripped = allowed_fuel.sub("", text.replace("tcs-fuel-logo.svg", ""))
         found = count(stripped, "fuel", re.I)
         print(f"{rel} 'fuel' outside approved Triumph fuel-card wording: {found}")
         if found:
