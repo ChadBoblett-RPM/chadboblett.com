@@ -42,7 +42,7 @@ def main() -> None:
         "--print-to-pdf-no-header",
         args.url,
     ]
-    subprocess.run(cmd, check=True, timeout=60)
+    subprocess.run(cmd, check=True, timeout=90)
     if not PDF_PATH.exists() or PDF_PATH.stat().st_size < 1000:
         raise SystemExit("PDF rebuild failed")
     print(f"Wrote {PDF_PATH.relative_to(ROOT)} ({PDF_PATH.stat().st_size} bytes)")

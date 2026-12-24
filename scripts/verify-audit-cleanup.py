@@ -62,17 +62,21 @@ def main() -> int:
     if member_37000:
         failures.append("HTML contains standalone member-count 37,000")
 
+    allowed_fuel = re.compile(r"fuel card", re.I)
     for rel in ("rpm-masters/index.html", "sponsors/index.html", "media-kit/index.html"):
         text = (ROOT / rel).read_text(encoding="utf-8")
-        found = count(text, "fuel", re.I)
-        print(f"{rel} 'fuel': {found}")
+        stripped = allowed_fuel.sub("", text)
+        found = count(stripped, "fuel", re.I)
+        print(f"{rel} 'fuel' outside approved Triumph fuel-card wording: {found}")
         if found:
-            failures.append(f"{rel} still contains fuel")
+            failures.append(f"{rel} still contains fuel outside approved Triumph fuel-card wording")
 
     print("PDF pages text length:", len(extracted))
+    pdf_without_fuel_card = allowed_fuel.sub("", extracted)
     for needle in ("fuel", "@chadboblett.com", "mailto:", "36.7K", "36,700", "36,000", "37,000", "please", "YouTube @ChadBoblett"):
         flags = re.I if needle in {"fuel", "please"} else 0
-        found = count(extracted, needle, flags)
+        haystack = pdf_without_fuel_card if needle == "fuel" else extracted
+        found = count(haystack, needle, flags)
         print(f"PDF {needle!r}: {found}")
         if found:
             failures.append(f"PDF contains {found} occurrence(s) of {needle!r}")
