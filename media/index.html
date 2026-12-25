@@ -3,28 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Media | Chad Boblett</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://chadboblett.com/#media">
-<meta http-equiv="refresh" content="0; url=/#media">
+<title>Archive Hub | Chad Boblett</title>
+<meta name="description" content="Press, podcasts, industry talks, 2019 articles, and the Chad Boblett media kit.">
+<meta name="author" content="Chad Boblett">
+<meta name="theme-color" content="#141414">
+<link rel="canonical" href="https://chadboblett.com/media/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chad Boblett">
+<meta property="og:title" content="Archive Hub | Chad Boblett">
+<meta property="og:description" content="Press, podcasts, industry talks, 2019 articles, and the Chad Boblett media kit.">
+<meta property="og:url" content="https://chadboblett.com/media/">
+<meta property="og:image" content="https://chadboblett.com/assets/brand/archive_press_header.png">
+<meta property="og:image:alt" content="Press, Podcasts and Industry Talks banner for Chad Boblett and Rate Per Mile Masters">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
-<script>location.replace("/#media");</script>
 </head>
 <body>
-<a class="skip" href="/#media">Skip to media</a>
-<header class="site-header"><div class="wrap nav"><a class="brand" href="/">Chad Boblett</a></div></header>
-<main id="main" class="band">
-  <div class="wrap center">
-    <h1 style="color:var(--navy)">Media &amp; Press is on the home page.</h1>
-    <p class="lead" style="margin:0 auto 1em">You'll be taken there automatically. If not, use the button below.</p>
-    <div class="cta-row center">
-      <a class="btn btn-primary" href="/#media">Go to Media &amp; Press</a>
-    </div>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Chad Boblett, home">Chad Boblett</a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul>
+        <li><a href="/rpm-masters/">Rate Per Mile Masters</a></li>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="/sponsors/">Partners</a></li>
+        <li><a href="/media/" aria-current="page">Media</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a class="nav-cta" href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <img class="brand-banner" src="/assets/brand/archive_press_header.png" width="1280" height="720" alt="Press, Podcasts and Industry Talks banner for Chad Boblett and Rate Per Mile Masters" fetchpriority="high" decoding="async">
+    <p class="eyebrow">Archive Hub</p>
+    <h1>Press, podcasts and industry talks</h1>
+    <p class="lead">Browse Chad Boblett's past media coverage, classic 2019 articles, and media kit.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <ul class="archive-hub-links">
+      <li><a href="/#media">Media and Press library</a></li>
+      <li><a href="/articles/">2019 Rate Per Mile Masters / DAT articles</a></li>
+      <li><a href="/media-kit/">Media kit</a></li>
+      <li><a href="/mats/">MATS Cost-Per-Mile Worksheet preview</a></li>
+    </ul>
+  </div>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap"><p>© 2026 Chad Boblett · Rate Per Mile Masters</p></div></footer>
+<footer class="site-footer" aria-label="Site footer">
+  <div class="wrap">
+    <ul class="social" aria-label="Chad on social media">
+      <li><a href="https://x.com/ChadBoblett">X @ChadBoblett</a></li>
+      <li><a href="https://www.linkedin.com/in/chadboblett">LinkedIn</a></li>
+      <li><a href="https://www.facebook.com/boblett">Facebook</a></li>
+      <li><a href="https://www.facebook.com/groups/rpmmasters">Rate Per Mile Masters group</a></li>
+    </ul>
+    <p><a href="/">Chad Boblett</a> · <a href="/rpm-masters/">Rate Per Mile Masters</a></p>
+    <p>Contact: <a href="https://www.linkedin.com/in/chadboblett">Message Chad on LinkedIn</a> · <a href="https://x.com/ChadBoblett">X @ChadBoblett</a></p>
+    <p>© 2026 Chad Boblett · Rate Per Mile Masters</p>
+  </div>
+</footer>
+<script>
+const b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);m.querySelector('ul').classList.toggle('open',!o);});
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.querySelector('ul').classList.remove('open');b.setAttribute('aria-expanded','false');}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){m.querySelector('ul').classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});
+</script>
 </body>
 </html>
