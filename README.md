@@ -3,9 +3,10 @@ Static site for Chad Boblett, hosted on GitHub Pages with the custom domain chad
 
 ## Rebuild generated files
 
-After editing `media.json`, pre-render the homepage media library:
+After editing `media.json`, refresh YouTube thumbnails and pre-render the media library:
 
 ```
+python3 scripts/fetch-youtube-thumbnails.py
 python3 scripts/build-media-library.py
 ```
 

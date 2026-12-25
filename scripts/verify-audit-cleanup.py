@@ -34,12 +34,48 @@ def main() -> int:
     extracted = pdf_text()
     failures = []
 
-    media_cards = index.count('class="card" data-q=')
+    media_page = (ROOT / "media" / "index.html").read_text(encoding="utf-8")
+    media_json = (ROOT / "media.json").read_text(encoding="utf-8")
+    media_cards = index.count('data-q="')
+    media_page_cards = media_page.count('data-q="')
     print(f"index.html media cards: {media_cards}")
+    print(f"media/index.html media cards: {media_page_cards}")
     if media_cards != 445:
         failures.append(f"expected 445 rendered media cards, found {media_cards}")
+    if media_page_cards != 445:
+        failures.append(f"expected 445 rendered media cards on /media/, found {media_page_cards}")
     if "The media library didn't load" in index:
         failures.append("index.html still contains the static media-library failure message")
+
+    headshot_needles = (
+        "assets/headshot-440.jpg",
+        "assets/headshot-880.jpg",
+        "assets/headshot.jpg",
+        "/assets/headshot-440.jpg",
+        "/assets/headshot-880.jpg",
+        "/assets/headshot.jpg",
+    )
+    for label, blob in (("media.json", media_json), ("index.html media library", index), ("media/index.html", media_page)):
+        found = sum(blob.count(needle) for needle in headshot_needles)
+        # Portrait headshots remain allowed on homepage hero/about; only flag library/json fallbacks.
+        if label != "index.html media library":
+            print(f"{label} headshot image refs: {found}")
+            if found:
+                failures.append(f"{label} still references a headshot image")
+        else:
+            library = index.split("<!-- MEDIA_LIBRARY_START -->", 1)[-1].split("<!-- MEDIA_LIBRARY_END -->", 1)[0]
+            lib_found = sum(library.count(needle) for needle in headshot_needles)
+            print(f"homepage media library headshot image refs: {lib_found}")
+            if lib_found:
+                failures.append("homepage media library still uses a headshot thumbnail")
+
+    thumbs = sorted((ROOT / "assets" / "media").glob("*.jpg"))
+    print(f"local YouTube thumbnails: {len(thumbs)}")
+    if len(thumbs) != 22:
+        failures.append(f"expected 22 local YouTube thumbnails, found {len(thumbs)}")
+    for thumb in thumbs:
+        if thumb.stat().st_size < 4000:
+            failures.append(f"{thumb.relative_to(ROOT)} looks like a placeholder thumbnail")
 
     checks = {
         "@chadboblett.com": 0,
