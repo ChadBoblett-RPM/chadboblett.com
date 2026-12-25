@@ -77,7 +77,8 @@
     "type": "video",
     "date": "2017-01-07",
     "url": "https://www.youtube.com/watch?v=NpUkQJpn13o",
-    "summary": "Boblett's first YouTube video, a drive on I-64 in Lexington."
+    "summary": "Boblett's first YouTube video, a drive on I-64 in Lexington.",
+    "image": "/assets/media/lexington-ky-i-64-npukqjpn13o.jpg"
   },
   {
     "title": "Rate Per Mile Masters founder Chad Boblett from MATS: How broker relationships saved him during recent downturn",
@@ -109,7 +110,8 @@
     "type": "video",
     "date": "2017-05-17",
     "url": "https://www.youtube.com/watch?v=Axr7mUQieMM",
-    "summary": "Boblett's own video explaining his 3 o'clock hustle and inviting viewers to Rate Per Mile Masters."
+    "summary": "Boblett's own video explaining his 3 o'clock hustle and inviting viewers to Rate Per Mile Masters.",
+    "image": "/assets/media/do-the-3-o-clock-hustle-axr7muqiemm.jpg"
   },
   {
     "title": "Posting Trucks and the 80/20 Rule",
@@ -262,7 +264,7 @@
     "date": "2018-09-25",
     "url": "https://www.youtube.com/watch?v=T8_cN2hrg28",
     "summary": "Video of Boblett's spot-market primer at GATS 2018.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/rock-your-rate-making-the-most-of-the-freight-spot-marke-t8_cn2hrg28.jpg"
   },
   {
     "title": "'Rock your rate': Using spot market demand data to advantage",
@@ -287,7 +289,7 @@
     "date": "2018-10-24",
     "url": "https://www.youtube.com/watch?v=4PXFQK1VXXI",
     "summary": "Panel at Transparency18 in Atlanta (May 2018) with Boblett, Kenny Long, Pete Emahiser and OOIDA's Rod Nofziger on tech and small carriers.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/transparency18-how-is-technology-affecting-and-enabling-4pxfqk1vxxi.jpg"
   },
   {
     "title": "Transparency18: How is Technology Affecting and Enabling the Micro-Carrier? (Part 2)",
@@ -296,7 +298,7 @@
     "date": "2018-10-24",
     "url": "https://www.youtube.com/watch?v=3gDKBg89tWA",
     "summary": "Second half of the Transparency18 micro-carrier technology panel featuring Boblett.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/transparency18-how-is-technology-affecting-and-enabling-3gdkbg89twa.jpg"
   },
   {
     "title": "An owner-operator shares his advice for choosing the right loads",
@@ -304,7 +306,8 @@
     "type": "video",
     "date": "2018-11-05",
     "url": "https://www.youtube.com/watch?v=mB2cUcWgXU0",
-    "summary": "Uber Freight video of Boblett sharing advice on choosing loads."
+    "summary": "Uber Freight video of Boblett sharing advice on choosing loads.",
+    "image": "/assets/media/an-owner-operator-shares-his-advice-for-choosing-the-rig-mb2cucwgxu0.jpg"
   },
   {
     "title": "4 lessons the Marines taught me about owning a business",
@@ -360,7 +363,8 @@
     "type": "video",
     "date": "2019-04-16",
     "url": "https://www.youtube.com/watch?v=E_IL8NboKSU",
-    "summary": "Boblett tours some of his favorite booths at MATS 2019 for DAT."
+    "summary": "Boblett tours some of his favorite booths at MATS 2019 for DAT.",
+    "image": "/assets/media/truck-show-tips-highlights-from-mats-2019-e_il8nboksu.jpg"
   },
   {
     "title": "Rates hack: The spot market 3 o’clock hustle",
@@ -392,7 +396,8 @@
     "type": "video",
     "date": "2019-08-17",
     "url": "https://www.youtube.com/watch?v=t2X_OOJohWs",
-    "summary": "Rate Per Mile Masters channel upload of the 3 o'clock hustle video."
+    "summary": "Rate Per Mile Masters channel upload of the 3 o'clock hustle video.",
+    "image": "/assets/media/do-the-3-o-clock-hustle-t2x_oojohws.jpg"
   },
   {
     "title": "A freight windfall hints that the trucking 'bloodbath' may let up",
@@ -584,7 +589,8 @@
     "type": "video",
     "date": "2021-10-20",
     "url": "https://www.youtube.com/watch?v=HzetZPV2ZVw",
-    "summary": "SmartHop fireside chat with CEO Guillermo Garcia and Boblett on costs and insurance."
+    "summary": "SmartHop fireside chat with CEO Guillermo Garcia and Boblett on costs and insurance.",
+    "image": "/assets/media/what-impacts-a-trucker-s-bottom-line-hzetzpv2zvw.jpg"
   },
   {
     "title": "Ever wanted to be able to post your truck with a rate attached? Now you can",
@@ -609,7 +615,7 @@
     "date": "2022-04-15",
     "url": "https://www.youtube.com/watch?v=VXlFia7KXMc",
     "summary": "Boblett's MATS 2022 Pro Talk on moving from company driver to carrier with his own authority.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/going-the-extra-mile-from-driver-to-carrier-vxlfia7kxmc.jpg"
   },
   {
     "title": "Negotiating from the Driver's Seat",
@@ -618,7 +624,7 @@
     "date": "2022-04-15",
     "url": "https://www.youtube.com/watch?v=uXEFOQVAye4",
     "summary": "MATS 2022 negotiation session presented by DAT's Robert Rouse and Boblett.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/negotiating-from-the-driver-s-seat-uxefoqvaye4.jpg"
   },
   {
     "title": "How to speak your freight broker's language with confidence",
@@ -682,7 +688,8 @@
     "type": "podcast",
     "date": "2023-09-22",
     "url": "https://www.youtube.com/watch?v=oP2rNWONKKc",
-    "summary": "Interview with Cameron Pechia on Boblett's path from rock bottom to a successful owner-operator."
+    "summary": "Interview with Cameron Pechia on Boblett's path from rock bottom to a successful owner-operator.",
+    "image": "/assets/media/surviving-and-thriving-in-the-trucking-industry-with-rat-op2rnwonkkc.jpg"
   },
   {
     "title": "5 things to watch for at MATS: Beating fraud, sluggish markets",
@@ -706,7 +713,8 @@
     "type": "podcast",
     "date": "2024-03-28",
     "url": "https://www.youtube.com/watch?v=ey7RbkBKxlo",
-    "summary": "Trucking & Safety Matters episode with Thom Albrecht on rates, power only, safety scores and authority."
+    "summary": "Trucking & Safety Matters episode with Thom Albrecht on rates, power only, safety scores and authority.",
+    "image": "/assets/media/tips-to-stay-afloat-in-tough-times-including-the-use-of-ey7rbkbkxlo.jpg"
   },
   {
     "title": "Hauling Success: Insights from Rate Per Mile Masters",
@@ -715,7 +723,7 @@
     "date": "2024-04-09",
     "url": "https://www.youtube.com/watch?v=oHvUpz0QWb4",
     "summary": "MATS 2024 Rate Per Mile Masters talk on the spot market, authority, brokers and power only.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/hauling-success-insights-from-rate-per-mile-masters-ohvupz0qwb4.jpg"
   },
   {
     "title": "Chad Boblett's Owner-Operator Tips To Stay Afloat During Tough Times",
@@ -748,7 +756,7 @@
     "date": "2024-04-24",
     "url": "https://www.youtube.com/watch?v=kevjXogm_ak",
     "summary": "Video of Boblett's FreightWaves fireside chat.",
-    "image": "assets/headshot-440.jpg"
+    "image": "/assets/media/behind-the-wheel-expert-advice-from-an-owner-operator-wi-kevjxogm_ak.jpg"
   },
   {
     "title": "FreightWaves Small Fleet & Owner-Operator Summit 2024 (agenda)",
@@ -756,8 +764,7 @@
     "type": "talk",
     "date": "2024-04-24",
     "url": "https://live.freightwaves.com/small-fleet-owner-operator-summit-2024",
-    "summary": "Agenda listing Boblett's fireside chat 'Behind the Wheel: Expert Advice from an Owner-Operator' with Grace Sharkey.",
-    "image": "assets/headshot-440.jpg"
+    "summary": "Agenda listing Boblett's fireside chat 'Behind the Wheel: Expert Advice from an Owner-Operator' with Grace Sharkey."
   },
   {
     "title": "How to Increase Your Trucking Income with Power Only",
@@ -773,7 +780,8 @@
     "type": "video",
     "date": "2024-12-09",
     "url": "https://www.youtube.com/watch?v=3tBgIoUHgoQ",
-    "summary": "Triumph video of Boblett's tips for saving money in a down market."
+    "summary": "Triumph video of Boblett's tips for saving money in a down market.",
+    "image": "/assets/media/how-truckers-save-money-during-a-down-market-3tbgiouhgoq.jpg"
   },
   {
     "title": "Top Tips for Truckers Needing to Save Money",
@@ -781,7 +789,8 @@
     "type": "video",
     "date": "2024-12-09",
     "url": "https://www.youtube.com/watch?v=c1AMnDmhXwY",
-    "summary": "Triumph video of Boblett's money-saving tips for trucking company owners."
+    "summary": "Triumph video of Boblett's money-saving tips for trucking company owners.",
+    "image": "/assets/media/top-tips-for-truckers-needing-to-save-money-c1amndmhxwy.jpg"
   },
   {
     "title": "How to Survive a Freight Recession",
@@ -789,7 +798,8 @@
     "type": "video",
     "date": "2024-12-09",
     "url": "https://www.youtube.com/watch?v=1RBDx-AmXVo",
-    "summary": "Triumph video of Boblett's advice for surviving a freight recession."
+    "summary": "Triumph video of Boblett's advice for surviving a freight recession.",
+    "image": "/assets/media/how-to-survive-a-freight-recession-1rbdx-amxvo.jpg"
   },
   {
     "title": "Ep. #47: Chad Boblett, Owner-Operator of Boblett Brothers and Creator of Rate Per Mile Masters",
@@ -805,7 +815,8 @@
     "type": "video",
     "date": "2024-12-23",
     "url": "https://www.youtube.com/watch?v=2qVlNEbIxNc",
-    "summary": "Video version of The Freight Pod episode 47."
+    "summary": "Video version of The Freight Pod episode 47.",
+    "image": "/assets/media/ep-47-chad-boblett-video-2qvlnebixnc.jpg"
   },
   {
     "title": "MATS 2025 Pro Talks: Going the Extra Mile. Getting your Authority and Working with Brokers",
@@ -813,8 +824,7 @@
     "type": "talk",
     "date": "2025-03-27",
     "url": "https://web.archive.org/web/20250325/https://truckingshow.com/education/",
-    "summary": "Archived MATS 2025 Pro Talks schedule: Boblett's RPM Masters session, Thu. Mar. 27, 2025, 1-2 PM, East Hall ProTalks Stage.",
-    "image": "assets/headshot-440.jpg"
+    "summary": "Archived MATS 2025 Pro Talks schedule: Boblett's RPM Masters session, Thu. Mar. 27, 2025, 1-2 PM, East Hall ProTalks Stage."
   },
   {
     "title": "We're back at MATS with a Pro-Talk! (LoadPay MATS 2026)",
@@ -847,7 +857,7 @@
     "date": "2026-04-03",
     "url": "https://www.youtube.com/watch?v=flBV0onG2SY",
     "summary": "MATS 2026 Triumph/LoadPay session with LoadPay President David Viehler, Boblett and Sammy Lloyd.",
-    "image": "https://i.ytimg.com/vi/flBV0onG2SY/maxresdefault.jpg"
+    "image": "/assets/media/carrier-success-technology-meets-lessons-from-the-road-flbv0ong2sy.jpg"
   },
   {
     "title": "Rate Per Mile Masters: How to Name Your Price in the 2026 Market Flip",
@@ -856,7 +866,7 @@
     "date": "2026-04-03",
     "url": "https://www.youtube.com/watch?v=RWZnakbELOw",
     "summary": "MATS 2026 Rate Per Mile Masters session on advanced spot-market negotiation for owner-operators.",
-    "image": "https://i.ytimg.com/vi/RWZnakbELOw/maxresdefault.jpg"
+    "image": "/assets/media/rate-per-mile-masters-how-to-name-your-price-in-the-2026-rwznakbelow.jpg"
   },
   {
     "title": "The Weigh-In: Owner-Operator Chad Boblett on Managing a Business",
@@ -872,8 +882,7 @@
     "type": "talk",
     "date": null,
     "url": "https://live.freightwaves.com/event-speakers/chad-boblett",
-    "summary": "FreightWaves events speaker page for Boblett.",
-    "image": "assets/headshot-440.jpg"
+    "summary": "FreightWaves events speaker page for Boblett."
   },
   {
     "title": "Alert for Carriers: Broker Failures Looming - Protect Yourself",
@@ -897,8 +906,7 @@
     "type": "talk",
     "date": null,
     "url": "https://truckingshow.com/education/",
-    "summary": "MATS education page listing Boblett as a session speaker (Founder, Rate Per Mile Masters).",
-    "image": "assets/headshot-440.jpg"
+    "summary": "MATS education page listing Boblett as a session speaker (Founder, Rate Per Mile Masters)."
   },
   {
     "title": "Andrew Silver announces The Freight Pod episode with Chad Boblett",
@@ -1690,8 +1698,7 @@
     "type": "mention",
     "date": "2019-11-27",
     "url": "https://www.freightwaves.com/freight-tech-award-2019/awards-freighttech2020-voters",
-    "summary": "FreightWaves names Chad Boblett, founder of Rate Per Mile Masters and owner-operator at Boblett Brothers LLC, among the FreightTech 2020 voter panel.",
-    "image": "assets/headshot-440.jpg"
+    "summary": "FreightWaves names Chad Boblett, founder of Rate Per Mile Masters and owner-operator at Boblett Brothers LLC, among the FreightTech 2020 voter panel."
   },
   {
     "title": "Chad Boblett — FreightTech voter portrait",
@@ -3163,7 +3170,8 @@
     "type": "video",
     "date": "2023-04-17",
     "url": "https://www.youtube.com/watch?v=7QW2I9TwhUY",
-    "summary": "Chad introduces himself and presents broker-rate negotiation strategies in this 41-minute MATS recording."
+    "summary": "Chad introduces himself and presents broker-rate negotiation strategies in this 41-minute MATS recording.",
+    "image": "/assets/media/getting-better-rates-with-brokers-7qw2i9twhuy.jpg"
   },
   {
     "title": "@mnderitu2003 @ChadBoblett https://t.co/qGwaNIlAzA",

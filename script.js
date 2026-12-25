@@ -5,6 +5,7 @@ if(b&&m){
 }
 (function(){
  const L={article:'Articles',podcast:'Podcasts',video:'Videos',talk:'Talks',post:'Posts',photo:'Photos',mention:'Mentions'};
+ const LINK={article:'Read article',podcast:'Listen',video:'Watch video',talk:'View talk',post:'View post',photo:'View photo',mention:'View mention'};
  const PAGE=8;
  const list=document.getElementById('media-list'),fl=document.querySelector('.filters');
  const search=document.getElementById('media-search');
@@ -13,6 +14,8 @@ if(b&&m){
  const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const safe=u=>/^https?:\/\//i.test(u||'')?u:'#';
  const expand=t=>String(t??'').replace(/RPM Masters/g,'Rate Per Mile Masters');
+ const headshot=u=>/headshot(?:-440|-880)?\.(?:jpe?g|webp)/i.test(u||'');
+ const localThumb=u=>/^\/assets\/media\/[^"' ]+\.(?:jpe?g|webp|png)$/i.test(u||'')&&!headshot(u);
  const showError=()=>{
   if(list.querySelector('.media-group'))return;
   let empty=document.getElementById('media-empty');
@@ -74,16 +77,18 @@ if(b&&m){
    const sec=document.createElement('div');sec.className='media-group';sec.dataset.type=t;
    sec.innerHTML=`<h3>${L[t]} <span class="count">(${g.length})</span></h3><ul class="media-items">`+g.map(i=>{
     const title=expand(i.title),outlet=expand(i.outlet),summary=expand(i.summary);
-    const thumb=i.image&&(safe(i.image)!=='#'||!/^https?:\/\//i.test(i.image))?`<img class="media-thumb" src="${esc(i.image)}" alt="" loading="lazy" decoding="async">`:'';
+    const url=safe(i.url);
+    const thumb=localThumb(i.image)?`<img class="media-thumb" src="${esc(i.image)}" alt="" width="1280" height="720" loading="lazy" decoding="async">`:'';
+    const card=thumb?'card video-card':'card press-card';
     const q=[title,outlet,summary,i.date].join(' ').toLowerCase();
-    return `<li class="card" data-q="${esc(q)}"><p class="meta">${esc(outlet)}${i.date?' · <time datetime="'+esc(i.date)+'">'+esc(i.date)+'</time>':''}</p>${thumb}<h4><a href="${esc(safe(i.url))}">${esc(title)}</a></h4>${summary?'<p>'+esc(summary)+'</p>':''}</li>`;
+    return `<li class="${card}" data-q="${esc(q)}">${thumb}<p class="meta">${esc(outlet)}${i.date?' · <time datetime="'+esc(i.date)+'">'+esc(i.date)+'</time>':''}</p><h4><a href="${esc(url)}">${esc(title)}</a></h4>${summary?'<p>'+esc(summary)+'</p>':''}<p class="media-link"><a href="${esc(url)}">${esc(LINK[i.type]||'Open')}</a></p></li>`;
    }).join('')+'</ul>';
    list.appendChild(sec);
   });
   wire();
  };
  if(list.querySelector('.media-group')) wire();
- else fetch('media.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(items=>{
+ else fetch('/media.json').then(r=>r.ok?r.json():[]).catch(()=>[]).then(items=>{
   if(!Array.isArray(items))items=[];
   render(items);
  });
